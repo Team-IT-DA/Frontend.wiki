@@ -1,12 +1,20 @@
 <h1>📆 Planning</h1>
 <ul>
- <li><a href = "">🛠 Skill Spec</li>
- <li><a href = "">🎨 Wireframe</li>
- <li><a href = "">💻 Use Case Diagram</li>
+ <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%F0%9F%9B%A0-Skill-Spec">🛠 Skill Spec</li>
+ <li><a href = "https://www.figma.com/file/J0nqddp2DDYeZu74qIGcJO/ITDA?node-id=0%3A1">🎨 Wireframe</li>
+ <li><a href = "https://drive.google.com/file/d/1B0XblYFvEH1-WhifkTKgS56GG68vwRD5/view?usp=sharing">💻 Use Case Diagram</li>
  <li><a href = "https://docs.google.com/spreadsheets/d/1BsFOs8If5vOKRCDimrgaPGsIYuCfy2dGuNPyYVRqz8g/edit?usp=sharing">📑 Backlog</li>
 </ul>
 <h1>📚 Ground Rule</h1>
 <ul>
- <li><a href = "">🐹 Git Strategy</li>
+ <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%F0%9F%90%B9-Git-Strategy">🐹 Git Strategy</li>
 </ul>
-<details></details>
+<h1>👨‍💻 Agile Process</h1>
+  <details>
+   <summary>🧚주차별 회고</summary>
+    <ul><li><a href = "">3주차(07.19-07.25)</li></ul>
+  </details>
+ <details>
+   <summary>🌳회의록</summary>
+    <ul><li><a href = "">21.07.19</li></ul>
+  </details>
