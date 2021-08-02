@@ -16,5 +16,9 @@
   </details>
  <details>
    <summary>🌳회의록</summary>
-    <ul><li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(21.07.20)">21.07.20</li></ul>
+    <ul>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D(21.07.20)">21.07.20</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.08.02-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.08.02</li>
+</ul>
+
   </details>
