@@ -8,6 +8,7 @@
 <h1>📚 Ground Rule</h1>
 <ul>
  <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%F0%9F%90%B9-Git-Strategy">🐹 Git Strategy</li>
+ <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/%F0%9F%90%B1-Code-Convention">🐱 Code Convention</li>
 </ul>
 <h1>👨‍💻 Agile Process</h1>
   <details>
