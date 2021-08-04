@@ -27,4 +27,6 @@
 - 커밋 메세지 한국어 작성 OK
 
 ## 🎀 Branch 
+- 개발의 편의성을 위해 default 브랜치를 자주 사용하는 develop 브랜치로 변경
+- main브랜치의 이름도 배포용도로 사용하는 브랜치이기에, 용도에 맞게 release로 변경
 https://www.bangseongbeom.com/gitflow-bad.html
