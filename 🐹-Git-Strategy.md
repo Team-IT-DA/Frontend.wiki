@@ -25,3 +25,6 @@
 - 커밋 메세지 Reference: [https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/](https://djkeh.github.io/articles/How-to-write-a-git-commit-message-kor/)
 - 커밋은 '**설명할 수 있는 단위**'로 작성한다. 섞이지 않게!!
 - 커밋 메세지 한국어 작성 OK
+
+## 🎀 Branch 
+https://www.bangseongbeom.com/gitflow-bad.html
