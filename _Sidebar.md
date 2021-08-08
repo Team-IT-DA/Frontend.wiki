@@ -20,6 +20,15 @@
    <summary>🌳회의록</summary>
     <ul>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.20.%ED%99%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.20.화</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.06.26.%ED%86%A0-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.06.26.토</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.06.27.%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.06.27.일</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.02.%EA%B8%88-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.02.금</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.03.%ED%86%A0-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.03.토</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.05.%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.05.월</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.12.%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.12.월</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.19.%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.19.월</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.20.%ED%99%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.20.화</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.22.-%EB%AA%A9-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.22.목</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/15">21.07.30.금</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/28">21.08.02.월</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/36">21.08.04.수</li>
