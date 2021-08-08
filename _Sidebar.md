@@ -19,7 +19,6 @@
  <details>
    <summary>🌳회의록</summary>
     <ul>
-    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.20.%ED%99%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.20.화</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.06.26.%ED%86%A0-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.06.26.토</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.06.27.%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.06.27.일</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.02.%EA%B8%88-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.02.금</li>
