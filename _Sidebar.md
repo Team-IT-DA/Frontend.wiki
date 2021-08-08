@@ -20,8 +20,9 @@
    <summary>🌳회의록</summary>
     <ul>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.07.20.%ED%99%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.07.20.화</li>
-    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.08.02.%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.08.02.월</li>
-    <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/21.08.04.%EC%88%98-%ED%9A%8C%EC%9D%98%EB%A1%9D">21.08.04.수</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/15">21.07.30.금</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/28">21.08.02.월</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/36">21.08.04.수</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/51">21.08.08.일</li>
 </ul>
 
