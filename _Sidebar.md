@@ -32,6 +32,7 @@
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/28">21.08.02.월</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/36">21.08.04.수</li>
     <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/51">21.08.08.일</li>
+    <li><a href = "https://github.com/Team-IT-DA/Frontend/discussions/64">21.08.11.수</li>
 </ul>
 
   </details>
