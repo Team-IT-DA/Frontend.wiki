@@ -23,7 +23,7 @@
 <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/9%EC%9B%94-3,-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0(09.13-~-09.26)">9월 3, 4주차(09.13-09.26)</li>
 <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/10%EC%9B%94-1,-2%EC%A3%BC%EC%B0%A8(09.27-10.10)">10월 1, 2주차(09.27-10.10)</li>
 <li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/10%EC%9B%94-3%EC%A3%BC%EC%B0%A8(10.11-10.17)">10월 3주차(10.11-10.17)</li>
-<li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/10%EC%9B%94-4%EC%A3%BC%EC%B0%A8(10.18-10.24)">10월 4주차(10.18-10.24)</li>
+<li><a href = "https://github.com/Team-IT-DA/Frontend/wiki/10%EC%9B%94-4~5%EC%A3%BC%EC%B0%A8(10.18-10.31)">10월 4~5주차(10.18-10.31)</li>
 
 </ul>
   </details>
